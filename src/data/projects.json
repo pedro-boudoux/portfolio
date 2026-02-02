@@ -1,0 +1,28 @@
+[
+  {
+    "name": "premier-metrics",
+    "description": "Premier Metrics is a player statistics comparison website for the Premier League, allowing users to look up specific players' stats, compare and visualize them against other players.",
+    "tech": ["React", "CSS", "Supabase (PostgreSQL)", "Vercel", "Python", "Pandas"],
+    "links": {
+      "github": "https://github.com/pedro-boudoux/premier-metrics",
+      "live": "https://premier-metrics.vercel.app/"
+    }
+  },
+  {
+    "name": "gryph-planner",
+    "description": "Built at GDSC Hacks 2025, Gryph Planner extracts key academic deadlines from course outlines and gives users the option to download a .csv file or directly add events to Google Calendar via OAuth2.",
+    "tech": ["React", "Node.js", "Express", "Google Cloud", "Gemini", "OAuth2"],
+    "links": {
+      "github": "https://github.com/pedro-boudoux/gryph-planner"
+    }
+  },
+  {
+    "name": "portfolio-website",
+    "description": "The site you're currently on! Built with Next.js and Tailwind CSS, featuring a terminal-style interface inspired by my Hyprland setup.",
+    "tech": ["Next.js", "Tailwind", "Vercel"],
+    "links": {
+      "github": "https://github.com/pedro-boudoux/portfolio",
+      "live": "#"
+    }
+  }
+]

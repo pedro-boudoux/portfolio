@@ -1,0 +1,21 @@
+{
+  "name": "pedro",
+  "title": "pedro",
+  "bio": "i'm a computer science student at the university of guelph. ",
+  "links": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/pedro-boudoux"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/pedroboudoux/"
+    }
+  ],
+  "interests": [
+    "linux (hence, the terminal aesthetic)",
+    "terminals and terminal tools",
+    "backend development",
+    "open source software"
+  ]
+}

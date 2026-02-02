@@ -1,0 +1,7 @@
+{
+  "languages": ["C & C++", "Python", "JavaScript", "HTML & CSS", "SQL"],
+  "frameworks": ["Pandas", "Next.js", "Tailwind CSS", "React.js", "Express", "Node.js"],
+  "dev_tools": ["Git", "Postman", "ESLint"],
+  "technologies": ["Linux/Unix", "PostgreSQL", "RestAPIs"],
+  "other": ["Figma", "Photoshop"]
+}
